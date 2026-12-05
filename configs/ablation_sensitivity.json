@@ -1,0 +1,27 @@
+{
+  "description": "Ablation (E2) and sensitivity (E3) study of Section V.6 (990 runs). Read by src/run_ablation_sensitivity.py.",
+  "runs": 30,
+  "population": 40,
+  "ablation": {
+    "objective": "cost",
+    "nfe_max": 30000,
+    "penalty_factor": 10000,
+    "variants": {
+      "A0": "HHO (rerun on Case 1 only, to log how often rule (11) is clipped)",
+      "A1": "HHO without rule (11)",
+      "A2": "HHO + greedy acceptance",
+      "A3": "A2 + single-candidate dive",
+      "A4": "IHHO = A3 + elite Gaussian search (runs of the main campaign)",
+      "A5": "IHHO without rule (11)"
+    },
+    "run": {"ieee30": ["A0", "A1", "A2", "A3", "A5"], "ieee57": ["A1", "A2", "A3", "A5"]}
+  },
+  "sensitivity": {
+    "objective": "cost",
+    "cases": ["ieee30", "ieee57"],
+    "algorithms": ["HHO", "IHHO", "PSO-TVAC"],
+    "settings": [[1000, 30000], [100000, 30000], [10000, 15000], [10000, 60000]],
+    "settings_format": "[penalty factor, NFE_max]; the baseline (10000, 30000) is taken from the main campaign"
+  },
+  "workers": 2
+}

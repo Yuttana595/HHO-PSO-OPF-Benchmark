@@ -1,0 +1,16 @@
+{
+  "description": "Main campaign of Sections V.1-V.5 (1,020 runs). Read by src/run_main.py.",
+  "nfe_max": 30000,
+  "population": {"ieee30": 40, "ieee57": 40},
+  "runs": 30,
+  "seeds": "run k uses seed k (k = 0..29) for every algorithm, so all algorithms start run k from the same population",
+  "single_objective_algorithms": ["HHO", "IHHO", "PSO", "PSO-TVIW", "PSO-TVAC", "HPSO-TVAC"],
+  "multi_objective_algorithms": ["MOHHO", "MOPSO"],
+  "plan": [
+    ["ieee30", "cost"], ["ieee30", "loss"], ["ieee30", "cost_vd"], ["ieee30", "MO"],
+    ["ieee57", "cost"], ["ieee57", "loss"], ["ieee57", "MO"]
+  ],
+  "case_names": {"ieee30/cost": "Case 1", "ieee30/loss": "Case 2", "ieee30/cost_vd": "Case 3",
+                 "ieee57/cost": "Case 4", "ieee57/loss": "Case 5"},
+  "workers": 2
+}

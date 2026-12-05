@@ -1,0 +1,15 @@
+{
+  "description": "Parameter values used in src/algos.py and src/mo.py (Table II of the paper). This file documents the values; the code does not read it.",
+  "common": {"population": 40, "nfe_max": 30000, "penalty_factor": 10000, "feasibility_tolerance": 1e-4,
+             "newton_raphson": {"tolerance_pu": 1e-8, "max_iterations": 12, "start": "flat, generator buses at their set-points"},
+             "boundary_handling": "clip to the violated bound"},
+  "HHO": {"E0": "U(-1, 1)", "E": "2 E0 (1 - NFE/NFE_max)", "q, r": "U(0, 1)", "levy_beta": 1.5, "dive": "two candidates Y then Z, greedy"},
+  "IHHO": {"based_on": "HHO", "acceptance": "greedy for all moves", "dive": "single candidate (Y or Z with probability 0.5)",
+           "elite_gaussian_search": {"trials_per_iteration": "max(2, N_p/10)", "sigma": "(0.1 (1 - NFE/NFE_max) + 0.001) (UB - LB)"}},
+  "PSO": {"w": 0.7298, "c1": 1.49618, "c2": 1.49618, "vmax": "0.2 (UB - LB)", "initial_velocity": "U(-0.1 vmax, 0.1 vmax)", "boundary": "clip, velocity component set to 0"},
+  "PSO-TVIW": {"w": "0.9 -> 0.4", "c1": 2.0, "c2": 2.0},
+  "PSO-TVAC": {"w": "0.9 -> 0.4", "c1": "2.5 -> 0.5", "c2": "0.5 -> 2.5"},
+  "HPSO-TVAC": {"velocity": "no inertia term; re-initialised when it vanishes", "c1": "2.5 -> 0.5", "c2": "0.5 -> 2.5"},
+  "MOHHO": {"archive": 100, "leader": "crowding tournament from the archive", "constraint_handling": "constraint domination"},
+  "MOPSO": {"archive": 100, "w": "0.9 -> 0.4", "c1": 1.5, "c2": 1.5, "vmax": "0.2 (UB - LB)", "boundary": "clip, velocity component reversed and halved"}
+}

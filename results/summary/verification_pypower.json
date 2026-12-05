@@ -1,0 +1,67 @@
+{
+ "ieee30/cost": {
+  "alg": "PSO-TVAC",
+  "seed": 4,
+  "conv": true,
+  "d_cost": 6.821210263296962e-13,
+  "d_loss": 6.341593916658894e-13,
+  "viol_pp": 0.0,
+  "viol_ours": 0.0,
+  "cost": 800.412514278017,
+  "loss": 9.003614114996026,
+  "opf_success": true,
+  "opf_cost": 800.4117698248135,
+  "bkv": 800.4125142780164,
+  "opf_check_cost": 800.4117698248135,
+  "opf_viol": 0.0
+ },
+ "ieee30/loss": {
+  "alg": "PSO-TVIW",
+  "seed": 7,
+  "conv": true,
+  "d_cost": 1.5916157281026244e-12,
+  "d_loss": 1.1297629498585593e-12,
+  "viol_pp": 0.0,
+  "viol_ours": 0.0,
+  "cost": 967.6242145427832,
+  "loss": 3.0839815947923057
+ },
+ "ieee30/cost_vd": {
+  "alg": "PSO-TVAC",
+  "seed": 14,
+  "conv": true,
+  "d_cost": 3.410605131648481e-13,
+  "d_loss": 5.976016215214486e-07,
+  "viol_pp": 0.0,
+  "viol_ours": 0.0,
+  "cost": 803.6813133817068,
+  "loss": 9.84101049138053
+ },
+ "ieee57/cost": {
+  "alg": "PSO",
+  "seed": 27,
+  "conv": true,
+  "d_cost": 7.275957614183426e-12,
+  "d_loss": 2.0545343204503297e-11,
+  "viol_pp": 0.0,
+  "viol_ours": 0.0,
+  "cost": 41683.01500924315,
+  "loss": 15.233029762479418,
+  "opf_success": true,
+  "opf_cost": 41682.68159399939,
+  "bkv": 41683.01500924314,
+  "opf_check_cost": 41682.68159399939,
+  "opf_viol": 0.0
+ },
+ "ieee57/loss": {
+  "alg": "PSO-TVIW",
+  "seed": 13,
+  "conv": true,
+  "d_cost": 3.637978807091713e-11,
+  "d_loss": 4.231281991451397e-12,
+  "viol_pp": 0.0,
+  "viol_ours": 0.0,
+  "cost": 44880.62008586597,
+  "loss": 10.029355141601854
+ }
+}

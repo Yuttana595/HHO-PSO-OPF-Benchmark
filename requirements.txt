@@ -1,0 +1,6 @@
+# Tested with Python 3.13 and the versions in brackets
+numpy>=1.26        # (2.5.3)
+scipy>=1.11        # (1.18.1)
+matplotlib>=3.8    # (3.11.2)
+PYPOWER>=5.1.16    # (5.1.21) test data of the 57-bus system and independent verification
+pytest>=7          # (9.1.1) only for the tests
